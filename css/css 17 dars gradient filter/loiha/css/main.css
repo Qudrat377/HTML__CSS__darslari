@@ -1,0 +1,51 @@
+body {
+    background-color: rgb(80, 99, 99);
+}
+.gradient-box {
+    width: 600px;
+    height: 800px;
+
+    /* tepadan pastga o'zgaradi ranglar */
+    /* background-image: linear-gradient(red, blue); */
+
+    /* chapdan o'nga o'zgaradi ranglar  */
+    /* background-image: linear-gradient(to right, red, blue); */
+
+    /* diaganal o'zgarishi ranglarni  */
+    /* background-image: linear-gradient(to bottom right, red, blue); */
+    /* background-image: linear-gradient(to top left, red, blue); */
+
+    /* biz ikkitadan ko'p ham rang bera olamiza  */
+
+    background-image: linear-gradient(red, yellow, blue);
+}
+.radial-gradient-box {
+    width: 600px;
+    height: 800px;
+    background-image: radial-gradient( red, yellow, blue);
+    background-image: radial-gradient(circle, red, yellow, blue);
+}
+.box {
+    display: flex;
+}
+.blur {
+    filter: blur(10px);
+}
+.brightness {
+    filter: brightness(1);
+}
+.cantrast {
+    filter: contrast(0.5);
+}
+.grayscale {
+    filter: grayscale(0.7);
+}
+.huerotate {
+    filter: hue-rotate(180deg);
+}
+.invert {
+    filter: invert(100%);
+}
+.opasity {
+    filter: opacity(10%);
+}

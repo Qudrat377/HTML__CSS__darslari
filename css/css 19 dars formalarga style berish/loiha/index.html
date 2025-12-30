@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css bilan ishlash</title>
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+    <div class="container">
+        <form action="#" method="GET">
+        <label for="firstname">Ism</label>
+        <input type="text" id="firstname" name="firstname" placeholder="Ismingiz">
+
+        <label for="lastname"> Familiya</label>
+        <input type="text" id="lastname" name="lastname" placeholder="Famiyangiz">
+
+        <label for="country">Davlat</label>
+        <select name="country" id="country">
+            <option value="Uzbekistan">O'zbekiston</option>
+            <option value="Russia">Rosssiya</option>
+            <option value="Usa">AQSH</option>
+        </select>
+
+        <label for="message">Xabar</label>
+        <textarea name="message" id="message" placeholder="Xabaringiz"></textarea>
+
+        <button type="submit" class="button">Jo'natish</button>
+    </form>
+    </div>
+    <div class="container">
+        <!-- <input type="radio" name="gender" value="male" id="male">
+        <label for="male">Erkak</label>
+        <input type="radio" name="gender" value="fimale" id="fimale">
+        <label for="fimale">Ayol</label> -->
+
+        <h1>style berilgan radio tugmalar</h1>
+        <label class="form-control">Radio 1
+            <input type="radio" checked="checked" name="radio" value="radio-1">
+            <span class="custom-radio"></span>
+        </label>
+        <label class="form-control">Radio 2
+            <input type="radio" checked="checked" name="radio" value="radio-2">
+            <span class="custom-radio"></span>
+        </label>
+        <label class="form-control">Radio 3
+            <input type="radio" checked="checked" name="radio" value="radio-3">
+            <span class="custom-radio"></span>
+        </label>
+    </div>
+</body>
+</html>

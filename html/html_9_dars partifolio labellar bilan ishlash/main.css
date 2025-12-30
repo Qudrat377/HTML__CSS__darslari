@@ -1,0 +1,25 @@
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+body {
+    background-color: #998e8e;
+}
+
+header {
+    text-align: center;
+}
+
+.experience__company, .education__institution {
+    color: green;
+}
+
+table {
+    width: 100%;
+}
+
+.field {
+    margin-bottom: 5px;
+}

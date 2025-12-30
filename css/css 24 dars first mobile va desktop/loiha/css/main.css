@@ -1,0 +1,69 @@
+body {
+    background-color: rgb(80, 99, 99);
+}
+.box {
+    width: 500px;
+    height: 400px;
+    background-color: red;
+}
+
+/* <!-- media screenga kirish --> */
+
+/* @media only screen and (min-width: 600px) {
+    .box{
+        background-color: green;
+    }
+} */
+
+    /* <!-- bir nechta ekranlarga mo'ljallangandagi holatda min-widthning faoliyati--> */
+
+/* .box-2 {
+    width: 500px;
+    height: 400px;
+    background-color: red;
+}
+
+@media only screen and (min-width: 600px) {
+    .box-2 {
+        background-color: green;
+    }
+}
+
+@media only screen and (min-width: 900px) {
+    .box-2 {
+        background-color: blue;
+    }
+} */
+
+/* <!-- media screenga kirishmin-width --> */
+
+/* .box-max {
+    width: 500px;
+    height: 400px;
+    background-color: red;
+}
+
+ @media only screen and (max-width: 600px) {
+    .box-max {
+        background-color: green;
+    }
+ } */
+
+     /* <!-- bir nechta ekranlarga mo'ljallangandagi holatda max-widthning faoliyati--> */
+
+ .box-max-2 {
+    width: 500px;
+    height: 400px;
+    background-color: red;
+ }
+
+ @media only screen and (max-width: 900px) {
+    .box-max-2 {
+        background-color: blue;
+    }
+ }
+ @media only screen and (max-width: 600px) {
+    .box-max-2 {
+        background-color: green;
+    }
+ }

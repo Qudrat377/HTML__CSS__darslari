@@ -1,0 +1,19 @@
+body {
+    background-color: rgb(80, 99, 99);
+}
+
+/* div p {
+background-color: yellow;
+} */
+
+/* div > p {
+background-color: yellow;
+} */
+
+/* div + p {
+    background-color: yellow;
+} */
+
+div ~ p {
+    background-color: yellow;
+}

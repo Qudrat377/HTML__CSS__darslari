@@ -1,0 +1,65 @@
+body {
+    background-color: rgb(80, 99, 99);
+    height: 10000px;
+}
+.box {
+    background-color: red;
+    height: 200px;
+    margin-top: 10px;
+    bottom: 100px;
+    position: relative;
+}
+.link {
+    background-color: blue;
+    color: white;
+}
+.relative-box {
+    position: relative;
+    top: 20px;
+    left: 100px;
+    background-color: blue;
+    height: 100px;
+
+}
+.box1 {
+    background-color: red;
+    height: 50px;
+    
+}
+.fixed-box {
+    position: fixed;
+    top: 10px;
+    right: 0;
+background-color: blue;
+height: 100px;
+width: 100%;
+}
+.box2 {
+    background-color: red;
+    height: 200px;
+}
+.relative-box-1 {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    border: 5px solid red;
+}
+.absolute-box {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    width: 50px;
+    height: 100px;
+    border: 5px solid blue;
+}
+.sticky-box {
+    position: sticky;
+    top: 10px;
+    width: 200px;
+    height: 200px;
+    border: 5px solid red;
+}
+.high-box {
+    height: 10000px;
+    border: 5px solid blue;
+}

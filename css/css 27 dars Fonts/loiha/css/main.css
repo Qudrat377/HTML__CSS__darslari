@@ -1,0 +1,16 @@
+body {
+    background-color: rgb(80, 99, 99);
+}
+@font-face {
+    font-family: "Satisfy";
+    src: url("../fonts/Satisfy-Regular.ttf");
+}
+
+p {
+    font-family: "Satisfy";
+}
+a {
+    text-decoration: none;
+    font-size: 55px;
+    color: red;
+}

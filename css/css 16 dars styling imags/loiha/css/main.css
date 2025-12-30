@@ -1,0 +1,22 @@
+body {
+    background-color: rgb(80, 99, 99);
+}
+.rounded-image {
+    border-radius: 24px;
+}
+.circle-image {
+    border-radius: 50%;
+    width: 600px;
+    height: 600px;
+}
+.thumbnail-image {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 10px;
+}
+.opacity-image {
+    opacity: 0.5;
+}
+.opacity-image:hover {
+    opacity: 1;
+}

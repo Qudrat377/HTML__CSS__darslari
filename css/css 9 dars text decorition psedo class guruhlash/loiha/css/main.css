@@ -1,0 +1,28 @@
+body {
+    background-color: rgb(80, 99, 99);
+}
+.heading-1 {
+    text-decoration: underline;
+}
+.heading-2 {
+    text-decoration: line-through;
+}
+.link {
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+}
+.horev-uchun:hover {
+background-color: blue;
+color: white;
+}
+.active-uchun:active {
+background-color: red;
+}
+.heading-3, .heading-4 {
+    background-color: red;
+    color: white;
+}
+.heading-4 {
+    border: 5px solid blue;
+}

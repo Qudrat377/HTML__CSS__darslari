@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formalar</title>
+    <style>
+        .forma {
+            font-size: 40px;
+        }
+    </style>
+</head>
+<body>
+    <form action="/backEnd.js" method="GET">
+        <label for="user">Username</label>
+        <!-- "labelning for attiributi qiymati va inputning id attiributi qiymati bir xil bo'lishi kerak" -->
+        <input type="text" name="username" id="user"> <br><br>
+                <label for="Parol">Password</label>
+        <input type="password" name="username" id="Parol"><br><br>
+        <label for="passport">Passport</label>
+        <input type="file" name="passport" id="passport"><br><br>
+        <hr>
+        <label for="tajriba">Tajribangiz yilda</label>
+        <select name="experience" id="tajriba">
+<option value="0">Tajribam yo'q</option>
+<option value="1">Bir yildan kam</option>
+<option value="1">Bir yildan ko'p</option>
+        </select><br> <br>
+         <label for="haqida">Siz haqingizda</label><br>
+         <textarea name="about" id="haqida" rows="10" cols="40"></textarea><br><br>
+        <hr>
+
+        <a class="forma" href="https://www.w3schools.com/html/html_form_input_types.asp" target="_blank">Formalarni yaxshroq o'rganish uchun sayt</a>
+        <hr>
+        <button type="submit">Register</button>
+    </form>
+    
+</body>
+</html>

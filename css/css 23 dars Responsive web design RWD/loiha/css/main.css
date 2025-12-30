@@ -1,0 +1,8 @@
+body {
+    background-color: rgb(80, 99, 99);
+}
+.box {
+    width: 375px;
+    height: 200px;
+    background-color: red;
+}

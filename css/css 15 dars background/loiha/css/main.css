@@ -1,0 +1,42 @@
+body {
+    background-color: rgb(80, 99, 99);
+}
+.box {
+
+/* background xossalari */
+
+    height: 1000px;
+    background-image: url("../images/1.jpg");
+    color: white;
+
+/* background-repeat xossalari */
+
+    /* background-repeat: repeat; */
+
+    /* garizantalda takrorlanadi */
+    /* background-repeat: repeat-x; */
+
+    /* verticalda takrorlanadi */
+    /* background-repeat: repeat-y; */
+
+    /* biz agar takrorlanishni xoxlamasak */
+    background-repeat: no-repeat;
+    
+/* background-size xossalari */
+
+    /* background-size: cover; */
+    /* background-size: contain; */
+    background-size: 200px 100px !important;
+
+    /* background-position xossalari */
+
+    /* background-position: left center; */
+    border: 5px solid red;
+
+    background-position: 600px 300px;
+}
+.box a {
+    text-decoration: none;
+    font-size: 55px;
+    color: white;
+}

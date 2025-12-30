@@ -1,0 +1,139 @@
+body {
+  background-color: rgb(80, 99, 99);
+}
+
+/* <!-- animatsiyaning xossalari 1 dars --> */
+
+@keyframes box-mover /* bu yerdagi box-mover nom vazifasida kelmoqda uni o'zgartirish mumkin */ {
+  from {
+    left: 0;
+    background-color: red;
+    width: 200px;
+  }
+  to {
+    left: 500px;
+    background-color: green;
+    width: 400px;
+  }
+}
+.box {
+  width: 200px;
+  height: 200px;
+  position: relative;
+  background-color: red;
+  color: white;
+  animation-name: box-mover;
+  animation-duration: 1s;
+  animation-delay: 0s; /* animation delay bu kiritilgan vaqtdan keyin boshqa funksiyalarni ishlashiga yo'l ochi beradi */
+  animation-iteration-count: infinite; /* animation-iteration-count bu animatsiyani necha marta takrorlani shini bildiradi */
+}
+
+/* <!-- animatsiyaning xossalari 2 dars --> */
+
+@keyframes box-movers {
+  from {
+    left: 0;
+    background-color: red;
+    width: 200px;
+  }
+  to {
+    left: 500px;
+    background-color: green;
+    width: 400px;
+  }
+}
+.animation__2-dars {
+  width: 200px;
+  height: 200px;
+  position: relative;
+  background-color: red;
+  color: white;
+  animation-name: box-movers;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate-reverse; /* animation-direction bu animatsiyamizni orqadan oldingakeltiradi*/
+  animation-timing-function: ease-out;
+}
+
+/* <!-- animationga defoultdan tashqari yangi yani keyfremdagi xossalarni berish --> */
+
+@keyframes box-moverser {
+  0% {
+    left: 0;
+    background-color: red;
+    width: 200px;
+  }
+  100% {
+    left: 500px;
+    background-color: green;
+    width: 400px;
+  }
+}
+.animation__2-dars-defoult {
+  width: 200px;
+  height: 200px;
+  position: relative;
+  background-color: blue;
+  color: white;
+  animation-name: box-moverser;
+  animation-duration: 4s;
+  animation-fill-mode: forwards;
+  animation-delay: 2s;
+}
+
+    /* <!-- animationga state berish  --> */
+
+@keyframes box-movers-state {
+  0% {
+    left: 0;
+    background-color: red;
+    width: 200px;
+  }
+  100% {
+    left: 500px;
+    background-color: green;
+    width: 400px;
+  }
+}
+.animation__2-dars-state {
+  width: 200px;
+  height: 200px;
+  position: relative;
+  background-color: blue;
+  color: white;
+  animation-name: box-movers-state;
+  animation-duration: 4s;
+}
+.animation__2-dars-state:hover {
+    animation-play-state: paused;
+}
+
+/* <!-- animatsiyani cssda tezroq yozish usuli --> */
+
+@keyframes box-movers-short-write {
+  0% {
+    left: 0;
+    background-color: red;
+    width: 200px;
+  }
+  100% {
+    left: 500px;
+    background-color: green;
+    width: 400px;
+  }
+}
+.animation__2-dars-short-write {
+  width: 200px;
+  height: 200px;
+  position: relative;
+  background-color: red;
+  color: white;
+  /* animation-name: box-movers-short-write;
+  animation-duration: 4s;
+  animation-timing-function: linear;
+  animation-delay: 2s;
+  animation-direction: alternate;
+  animation-fill-mode: backwards;
+  animation-play-state: running; */
+  animation: box-movers-short-write 4s linear 2s backwards alternate running;
+}

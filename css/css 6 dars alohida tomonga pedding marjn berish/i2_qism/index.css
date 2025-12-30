@@ -1,0 +1,15 @@
+.selector {
+    border-width: 5px;
+    border-style: solid;
+    border-color: blue;
+}
+.selector1 {
+    margin: 10px;
+    border: 10px solid blue;
+}
+.selector2 {
+   border-top: 5px solid green;
+   border-right: 22px solid yellow;
+   border-bottom: 7px solid blue;
+   border-left: 10px solid red;
+}

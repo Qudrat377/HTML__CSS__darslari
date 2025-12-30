@@ -1,0 +1,279 @@
+body {
+  background-color: rgb(80, 99, 99);
+  font-family: sans-serif;
+}
+
+/* <!-- display flex  --> */
+
+.flex-container {
+  display: flex;
+  padding: 20px;
+  background-color: green;
+  border-radius: 10px;
+}
+.flex-item {
+  padding: 60px 15px;
+  background-color: white;
+  font-weight: bold;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* <!-- flexdagi ota bola munosabati --> */
+
+.flex-containers {
+  display: flex;
+  padding: 20px;
+  background-color: green;
+  border-radius: 10px;
+}
+.flex-itemim {
+  padding: 60px 15px;
+  background-color: white;
+  font-weight: bold;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* <!-- flex direction asoslari -->  */
+
+.flex-direction-container {
+  display: flex;
+  padding: 20px;
+  background-color: green;
+  border-radius: 10px;
+  flex-direction: row-reverse;
+}
+.flex-direction-item {
+  padding: 60px 15px;
+  background-color: white;
+  font-weight: bold;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* flex wrap  */
+
+.flex-wrap-container {
+  display: flex;
+  padding: 20px;
+  background-color: green;
+  border-radius: 10px;
+  flex-wrap: wrap-reverse;
+}
+
+.flex-wrap-item {
+  padding: 60px 15px;
+  background-color: white;
+  font-weight: bold;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* flex flow  */
+
+.flex-flow-container {
+  display: flex;
+  padding: 20px;
+  background-color: green;
+  border-radius: 10px;
+
+  /* flex flow bu flex wrap va flex direction xossalariga short write yani shularni qisqartirib yozish yo'li  */
+
+  flex-flow: row-reverse wrap;
+}
+.flex-flow-item {
+  padding: 60px 15px;
+  background-color: white;
+  font-weight: bold;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* <!-- flexda jastfay content xossalari -->  */
+
+.flex-justify-container {
+  display: flex;
+  padding: 20px;
+  background-color: green;
+  border-radius: 10px;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+.flex-justify-item {
+  padding: 60px 15px;
+  background-color: white;
+  font-weight: bold;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* <!-- flexboxdagi alin item xossalari --> */
+
+.flex-alian-container {
+  display: flex;
+  height: 400px;
+  padding: 20px;
+  background-color: green;
+  border-radius: 10px;
+  align-items: flex-end;
+}
+.flex-alian-item {
+  padding: 60px 15px;
+  background-color: white;
+  font-weight: bold;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* <!-- flexboxdagi alian content xossalari --> */
+
+.flex-alian-content-container {
+  display: flex;
+  height: 700px;
+  padding: 20px;
+  background-color: green;
+  border-radius: 10px;
+  flex-wrap: wrap;
+  align-content: space-evenly;
+  justify-content: center; /* jptdan so'rab o'zim qo'shdim */
+}
+.flex-alian-content-item {
+  padding: 60px 15px;
+  background-color: white;
+  font-weight: bold;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* <!-- flexbox order xossasi --> */
+
+.flex-order-container {
+  display: flex;
+  padding: 20px;
+  background-color: green;
+  border-radius: 10px;
+}
+.flex-order-item {
+  padding: 60px 15px;
+  background-color: white;
+  font-weight: bold;
+  margin: 10px;
+  border-radius: 10px;
+}
+.order-10 {
+order: 10;
+}
+.order-1 {
+order: 1;
+}
+.order-minus-5 {
+    order: -5;
+}
+
+    /* <!-- flex grow xossalari  --> */
+
+.flex-grow-container {
+  display: flex;
+  padding: 20px;
+  background-color: green;
+  border-radius: 10px;
+}
+.flex-grow-item {
+  padding: 60px 15px;
+  background-color: white;
+  font-weight: bold;
+  margin: 10px;
+  border-radius: 10px;
+}
+.flex-grow-5 {
+    flex-grow: 5;
+}
+.flex-grow-1 {
+    flex-grow: 1;
+}
+.flex-grow-2 {
+    flex-grow: 5;
+}
+
+    /* <!-- flex shrink xossalari --> */
+
+.flex-shrink-container {
+  display: flex;
+  padding: 20px;
+  background-color: green;
+  border-radius: 10px;
+}
+.flex-shrink-item {
+  padding: 60px 15px;
+  background-color: white;
+  font-weight: bold;
+  margin: 10px;
+  border-radius: 10px;
+}
+.flex-shrink-0 {
+flex-shrink: 0;
+}
+.flex-shrink-2 {
+    flex-shrink: 2;
+}
+
+    /* <!-- flexbox flex-basis xossasi --> */
+
+.flex-basis-container {
+  display: flex;
+  /* flex-direction: column; */
+  padding: 20px;
+  background-color: green;
+  border-radius: 10px;
+}
+.flex-basis-item {
+  padding: 60px 15px;
+  background-color: white;
+  font-weight: bold;
+  margin: 10px;
+  border-radius: 10px;
+}
+.flex-basis-300 {
+    flex-basis: 150px;
+}
+
+/* <!-- flexboxdagi flex xossasi va uning ishlatilish o'rni  --> */
+
+.flex-flex-container {
+  display: flex;
+  padding: 20px;
+  background-color: green;
+  border-radius: 10px;
+}
+.flex-flex-item {
+  padding: 60px 15px;
+  background-color: white;
+  font-weight: bold;
+  margin: 10px;
+  border-radius: 10px;
+}
+.flex-flex-2 {
+    flex: 0 0 400px;
+}
+
+    /* <!-- flexbox self xossasi --> */
+
+.flex-self-container {
+  display: flex;
+  height: 400px;
+  padding: 20px;
+  background-color: green;
+  border-radius: 10px;
+  align-items: flex-start;
+}
+.flex-self-item {
+  padding: 60px 15px;
+  background-color: white;
+  font-weight: bold;
+  margin: 10px;
+  border-radius: 10px;
+}
+.flex-self-2 {
+    align-self: flex-end;
+}

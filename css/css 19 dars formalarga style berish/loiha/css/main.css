@@ -1,0 +1,89 @@
+body {
+    background-color: rgb(80, 99, 99);
+}
+.container {
+    padding: 30px;
+}
+input[type=text], select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #0643de;
+    border-radius: 16px;
+    box-sizing: border-box;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+button {
+    background-color: #2E856F;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+button:hover {
+        background-color: #006A4E;
+}
+
+/* radio cheked botton */
+
+.form-control {
+    display: block;
+    position: relative;
+    padding-left: 36px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+/* brausernin radio battonini bekitish */
+
+.form-control input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+/* maxsus radio battonga style berish */
+
+.custom-radio {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 24px;
+    width: 24px;
+    background-color: #ddd;
+    border-radius: 50%;
+}
+
+/* sichqoncha olib borganda orqa fon rangining o'zgarishi */
+
+.form-control:hover input ~ .custom-radio {
+background-color: #ccc;
+}
+
+/* Radio batton tanlanganda uning orqa gon rangi o'zgarishi */
+
+.form-control input:checked ~ .custom-radio {
+    background-color: #2D846E;
+}
+
+/* Radio button tanlanganligini bildiruvchi belgi */
+
+.custom-radio::after {
+    top: 8px;
+    left: 8px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: white;
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+/* tanlangan paytida ko'rsatish */
+
+.form-control input:checked ~ .custom-radio::after {
+    display: block;
+}

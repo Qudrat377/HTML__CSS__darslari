@@ -1,0 +1,51 @@
+
+
+
+.box {
+
+    background-color: blue;
+    color: white;
+    text-align: center;
+}
+header {
+    height: 100px;
+    line-height: 100px;
+}
+
+nav {
+    margin-top: 1px;
+    height: 100px;
+    line-height: 100px;
+}
+
+section {
+    height: 500px;
+    margin-top: 1px;
+    /*    line-height: 500px; ichidagi so'zni o'rtaga olib keldi */
+    line-height: 500px;
+    width: 70%;
+    float:left
+}
+
+aside {
+    height: 500px;
+    margin-top: 1px;
+    line-height: 500px;
+    width: 29.9%;
+    float: left;
+    margin-left: 1px;
+    
+}
+
+footer {
+    height: 100px;
+    margin-top: 1px;
+    line-height: 100px;
+    float: left;
+    width: 100%;
+}
+
+.manzil {
+    font-size: 30px;
+    color: white;
+}

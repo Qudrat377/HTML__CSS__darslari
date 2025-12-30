@@ -1,0 +1,85 @@
+body {
+    background-color: rgb(80, 99, 99);
+}
+
+/* <!-- transition xossasiga kirish --> */
+
+/* .box {
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    transition: width 2s;
+}
+.box:hover {
+    width: 400px;
+} */
+
+/* endi bir nchtasiga transition xossasini berish htmldagi birichi divga bog'liq*/
+
+/* .box {
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    transition: width 2s, background-color 4s;
+}
+.box:hover {
+    width: 400px;
+    background-color: green;
+} */
+
+/* bu yerda hammasiga transition xossasini berish htmldagi birichi divga bog'liq*/
+
+.box {
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    transition: all 2s;
+}
+.box:hover {
+    width: 400px;
+    background-color: green;
+}
+
+    /* <!-- transition function --> */
+
+    .box-transition {
+        width: 200px;
+        height: 200px;
+        background-color: red;
+        transition: width 2s;
+        margin-bottom: 20px;
+    }
+    .box-transition:hover {
+        width: 400px;
+    }
+    .ease {
+        transition-timing-function: ease;
+    }
+    .linear {
+        transition-timing-function: linear;
+    }
+    .ease-in {
+        transition-timing-function: ease-in;
+    }
+    .ease-out {
+        transition-timing-function: ease-out;
+    }
+    .ease-in-out {
+        transition-timing-function: ease-in-out;
+    }
+    .cubic-bezier {
+        transition-timing-function: cubic-bezier(0.25, 0.1, 0.19, 1.46);
+    }
+    
+    /* <!-- transition delay --> */
+
+    .mouse {
+        width: 200px;
+        height: 200px;
+        background-color: red;
+        transition: width 2s;
+        transition-delay: 2s;
+    }
+    .mouse:hover {
+        width: 400px;
+    }
